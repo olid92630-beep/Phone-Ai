@@ -1,0 +1,14 @@
+{
+  "name": "jarvis-assistant",
+  "version": "2.0.0",
+  "description": "Personal JARVIS AI Assistant with Function Calling & Cross-Session Memory",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@google/genai": "^0.3.0",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2"
+  }
+}
